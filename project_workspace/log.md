@@ -407,3 +407,10 @@
 - 原因: 按用户要求以「根目录三文件简洁 + project-info 单模块文档」重建文档体系，便于 AI 先索引后改代码；移除旧 `output` 树。
 - 影响: 历史 `log.md` 中仍会出现已删除路径，属审计保留；现行约定以 `INDEX.md` 与 `project-info/` 为准。
 - 验证: `project_workspace/output` 已不存在；规则文件内已无指向 `output/` 的生效路径。
+
+## 2026-04-06 02:35:43
+- 作者: AI
+- 文件: `.gitignore`、Git 仓库首次提交 `dc4a22f`
+- 原因: 用户希望用 Git 存档；排除 `.env`、`data/`、`Lin_try/`（试验区体积极大）；首次提交作者信息使用一次性 `-c user.name/email`，请用户在本机执行 `git config user.name` / `user.email` 后可用 `git commit --amend --reset-author` 更正作者。
+- 影响: 远程推送前需配置身份与（可选）GitHub/Gitee 远程仓库。
+- 验证: `git log -1 --oneline` 可见初始提交。
