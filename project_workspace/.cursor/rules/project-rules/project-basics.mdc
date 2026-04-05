@@ -1,0 +1,30 @@
+---
+description: 项目通用规则与硬约束
+alwaysApply: true
+---
+
+# Project Basics
+
+## 规则优先级（最高）
+- 当 **本项目规则**（本仓库 `project_workspace/.cursor/rules/**`、以及仓库根目录 `INDEX.md`、`project-info/change-boundary.md` 中明确写死的约定）与 **Cursor 全局规则 / 用户级通用规则** 发生冲突时，**以本项目规则为准**。
+- 本项目内部若仍有冲突：优先遵循 `project-rules/project-basics.mdc` 与 `project-info/change-boundary.md`，其次为其他 `project-rules` 中 `alwaysApply: true` 的规则。
+
+## 项目背景
+- 本项目为基于 PCA 的人脸识别方法研究与系统实现。
+- 所有修改应优先保证识别流程正确、可解释、可维护。
+
+## 输出与环境
+- 回答与说明统一使用中文。
+- 默认按 Windows 环境与 PowerShell 习惯给出路径和命令。
+
+## 两条硬规则
+- 修改前必须先检查 `project-info/change-boundary.md`，确认可改范围后再动手。
+- 每次代码或配置改动完成后，必须在 `log.md` 追加记录，否则视为未完成。
+- `log.md` 记录必须使用本机当前时间，格式为 `YYYY-MM-DD HH:mm:ss`（精确到秒）。
+
+## 执行原则
+- 优先复用项目中已定义的函数与模块，不重复造轮子。
+- 不执行破坏性操作，不删除用户关键数据文件。
+- 仅在 `PCA_facial recognition_system/` 目录范围内执行开发改动。
+- `data/` 与 `Lin_try/` 目录禁止直接修改；`Lin_try/` 仅可读取参考。
+- 如引用 `Lin_try/` 代码，必须在说明中写明来源片段、引用原因和实现功能。

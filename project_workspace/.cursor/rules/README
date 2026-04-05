@@ -1,0 +1,26 @@
+# Rules 结构
+
+`.cursor/rules/`
+- `use-rules/`
+  - `workflow-prompts.mdc`：开发过程交互、执行顺序、收尾模板
+- `project-rules/`
+  - `project-basics.mdc`：项目通用规则与硬规则（始终生效）
+  - `change-boundary-rule.mdc`：修改边界执行规则（始终生效）
+  - `react-patterns.mdc`：前端组件与代码模式规范（若适用）
+  - `api-guidelines.mdc`：接口调用与错误处理规范（若适用）
+
+## 文档与索引（仓库根目录）
+
+- `INDEX.md`：**仅**模块文档路由表（改代码前先看）。
+- `ARCHITECTURE.md`：架构简表。
+- `REQUIREMENTS.md`：核心功能列表（简）。
+- `project-info/`：各模块**唯一详细设计**入口（文件名见 `INDEX.md`）；修改边界见 `project-info/change-boundary.md`。
+- `project_workspace/log.md`：变更日志（精确到秒）。
+
+## 执行说明
+
+- 规则文件使用 `.mdc` + frontmatter 元数据。
+- 修改前先读 `project-info/change-boundary.md`。
+- 修改后必须更新 `project_workspace/log.md`。
+- **优先级**：本项目规则（本目录 + `INDEX.md` + `project-info/change-boundary.md`）优先于 Cursor 全局与用户级通用规则；本项目内再以 `project-rules` 中 `alwaysApply: true` 为准。
+- 若本机存在用户级 Skills（`%USERPROFILE%\.cursor\skills\`），与项目规则冲突时仍以本项目为准。

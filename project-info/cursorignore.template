@@ -1,0 +1,32 @@
+# 复制到仓库根目录 `.cursorignore` 后按需调整
+
+# 构建与缓存
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+
+# 日志与临时
+*.log
+tmp/
+temp/
+
+# 大文件与模型权重
+*.zip
+*.pt
+*.pth
+*.onnx
+
+# 密钥
+.env
+.env.*
+*.pem
+*.key
+
+# 建议仍纳入上下文的文档（注释提醒）
+# INDEX.md
+# ARCHITECTURE.md
+# REQUIREMENTS.md
+# project-info/
+# project_workspace/log.md
