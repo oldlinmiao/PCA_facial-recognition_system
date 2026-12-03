@@ -1,0 +1,20 @@
+# system 目录运行说明
+
+在终端中进入本目录（路径按你本机安装位置调整）：
+
+```text
+cd /d "D:\VSCode\hello world\PCA_facial recognition_system\system"
+```
+
+## 常用命令
+
+- 打印启动网页的复制粘贴命令（默认）：`python start.py`
+- 启动 Streamlit 网页：`python start.py --mode frontend`
+- 终端跑 ORL 全量测试（仅一行摘要）：`python start.py --mode cli`
+- 打印完整测试日志：`python start.py --mode cli --verbose`
+- 直接运行主流程脚本：`python main.py`
+
+## 其它
+
+- API 配置自检（需已配置 `.env` 或环境变量）：`python check_api_config.py`
+- 模块与文档索引（仓库根目录）：`../INDEX.md`
