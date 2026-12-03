@@ -1,0 +1,2252 @@
+[
+  {
+    "time": "2026-03-27 14:15:06",
+    "query_name": "10.pgm",
+    "top1_name": "s6",
+    "top1_distance": 2.763874053955078,
+    "top2_name": "s23",
+    "top2_distance": 11.230987548828125
+  },
+  {
+    "time": "2026-03-27 14:25:17",
+    "query_name": "10.pgm",
+    "top1_name": "s6",
+    "top1_distance": 2.763874053955078,
+    "top2_name": "s23",
+    "top2_distance": 11.230987548828125
+  },
+  {
+    "time": "2026-03-27 14:26:23",
+    "query_name": "9.pgm",
+    "top1_name": "s6",
+    "top1_distance": 6.10530424118042,
+    "top2_name": "s38",
+    "top2_distance": 10.036538124084473
+  },
+  {
+    "time": "2026-03-27 14:30:21",
+    "query_name": "s4_9.pgm",
+    "top1_name": "s4",
+    "top1_distance": 3.434196710586548,
+    "top2_name": "s25",
+    "top2_distance": 7.952014923095703
+  },
+  {
+    "time": "2026-03-27 14:30:46",
+    "query_name": "s2_9.pgm",
+    "top1_name": "s2",
+    "top1_distance": 6.100031852722168,
+    "top2_name": "s27",
+    "top2_distance": 10.191177368164062
+  },
+  {
+    "time": "2026-03-27 14:30:50",
+    "query_name": "s2_10.pgm",
+    "top1_name": "s2",
+    "top1_distance": 3.595322370529175,
+    "top2_name": "s1",
+    "top2_distance": 11.166097640991211
+  },
+  {
+    "time": "2026-03-27 14:30:54",
+    "query_name": "s4_10.pgm",
+    "top1_name": "s4",
+    "top1_distance": 5.036501407623291,
+    "top2_name": "s23",
+    "top2_distance": 9.546469688415527
+  },
+  {
+    "time": "2026-03-27 14:30:58",
+    "query_name": "s4_9.pgm",
+    "top1_name": "s4",
+    "top1_distance": 3.434196710586548,
+    "top2_name": "s25",
+    "top2_distance": 7.952014923095703
+  },
+  {
+    "time": "2026-03-27 14:31:04",
+    "query_name": "s15_9.pgm",
+    "top1_name": "s15",
+    "top1_distance": 4.427428722381592,
+    "top2_name": "s8",
+    "top2_distance": 10.385048866271973
+  },
+  {
+    "time": "2026-03-27 14:31:09",
+    "query_name": "s15_10.pgm",
+    "top1_name": "s15",
+    "top1_distance": 4.307042598724365,
+    "top2_name": "s39",
+    "top2_distance": 10.223443031311035
+  },
+  {
+    "time": "2026-03-27 14:47:36",
+    "query_name": "s1_9.pgm",
+    "top1_name": "s1",
+    "top1_distance": 8.431255340576172,
+    "top2_name": "s24",
+    "top2_distance": 13.207584381103516
+  },
+  {
+    "time": "2026-03-27 14:50:04",
+    "query_name": "s1_9.pgm",
+    "top1_name": "s1",
+    "top1_distance": 8.431255340576172,
+    "top2_name": "s24",
+    "top2_distance": 13.207584381103516
+  },
+  {
+    "time": "2026-03-27 14:50:17",
+    "query_name": "s4_9.pgm",
+    "top1_name": "s4",
+    "top1_distance": 3.434196710586548,
+    "top2_name": "s25",
+    "top2_distance": 7.952014923095703
+  },
+  {
+    "time": "2026-03-27 14:50:27",
+    "query_name": "s4_9.pgm",
+    "top1_name": "s4",
+    "top1_distance": 3.434196710586548,
+    "top2_name": "s25",
+    "top2_distance": 7.952014923095703
+  },
+  {
+    "time": "2026-03-27 14:50:31",
+    "query_name": "s14_9.pgm",
+    "top1_name": "s14",
+    "top1_distance": 4.6393327713012695,
+    "top2_name": "s22",
+    "top2_distance": 9.19681453704834
+  },
+  {
+    "time": "2026-03-27 14:50:39",
+    "query_name": "s14_10.pgm",
+    "top1_name": "s14",
+    "top1_distance": 6.457213878631592,
+    "top2_name": "s37",
+    "top2_distance": 9.66666030883789
+  },
+  {
+    "time": "2026-03-27 14:50:44",
+    "query_name": "s26_10.pgm",
+    "top1_name": "s26",
+    "top1_distance": 2.2074944972991943,
+    "top2_name": "s28",
+    "top2_distance": 10.467528343200684
+  },
+  {
+    "time": "2026-03-27 14:50:49",
+    "query_name": "s39_10.pgm",
+    "top1_name": "s39",
+    "top1_distance": 7.794854640960693,
+    "top2_name": "s11",
+    "top2_distance": 11.612053871154785
+  },
+  {
+    "time": "2026-03-27 14:51:18",
+    "query_name": "s6_10.pgm",
+    "top1_name": "s6",
+    "top1_distance": 2.763874053955078,
+    "top2_name": "s23",
+    "top2_distance": 11.230987548828125
+  },
+  {
+    "time": "2026-03-27 14:51:21",
+    "query_name": "s23_10.pgm",
+    "top1_name": "s23",
+    "top1_distance": 3.9106316566467285,
+    "top2_name": "s38",
+    "top2_distance": 7.533797264099121
+  },
+  {
+    "time": "2026-03-27 14:51:27",
+    "query_name": "s39_10.pgm",
+    "top1_name": "s39",
+    "top1_distance": 7.794854640960693,
+    "top2_name": "s11",
+    "top2_distance": 11.612053871154785
+  },
+  {
+    "time": "2026-03-27 14:51:35",
+    "query_name": "s1_10.pgm",
+    "top1_name": "s17",
+    "top1_distance": 7.698265075683594,
+    "top2_name": "s1",
+    "top2_distance": 10.212786674499512
+  },
+  {
+    "time": "2026-03-27 14:51:43",
+    "query_name": "s5_10.pgm",
+    "top1_name": "s40",
+    "top1_distance": 6.177469253540039,
+    "top2_name": "s18",
+    "top2_distance": 8.559822082519531
+  },
+  {
+    "time": "2026-03-27 14:52:10",
+    "query_name": "s5_9.pgm",
+    "top1_name": "s5",
+    "top1_distance": 4.786642551422119,
+    "top2_name": "s3",
+    "top2_distance": 9.318683624267578
+  },
+  {
+    "time": "2026-03-27 14:52:14",
+    "query_name": "s5_10.pgm",
+    "top1_name": "s40",
+    "top1_distance": 6.177469253540039,
+    "top2_name": "s18",
+    "top2_distance": 8.559822082519531
+  },
+  {
+    "time": "2026-03-27 14:53:29",
+    "query_name": "s2_10.pgm",
+    "top1_name": "s2",
+    "top1_distance": 3.595322370529175,
+    "top2_name": "s1",
+    "top2_distance": 11.166097640991211
+  },
+  {
+    "time": "2026-03-27 14:53:32",
+    "query_name": "s2_10.pgm",
+    "top1_name": "s2",
+    "top1_distance": 3.595322370529175,
+    "top2_name": "s1",
+    "top2_distance": 11.166097640991211
+  },
+  {
+    "time": "2026-03-27 14:53:37",
+    "query_name": "s1_10.pgm",
+    "top1_name": "s17",
+    "top1_distance": 7.698265075683594,
+    "top2_name": "s1",
+    "top2_distance": 10.212786674499512
+  },
+  {
+    "time": "2026-03-27 14:57:07",
+    "query_name": "s1_9.pgm",
+    "top1_name": "s1",
+    "top1_distance": 8.431255340576172,
+    "top2_name": "s24",
+    "top2_distance": 13.207584381103516
+  },
+  {
+    "time": "2026-03-27 14:57:10",
+    "query_name": "s1_10.pgm",
+    "top1_name": "s17",
+    "top1_distance": 7.698265075683594,
+    "top2_name": "s1",
+    "top2_distance": 10.212786674499512
+  },
+  {
+    "time": "2026-03-27 14:57:12",
+    "query_name": "s6_10.pgm",
+    "top1_name": "s6",
+    "top1_distance": 2.763874053955078,
+    "top2_name": "s23",
+    "top2_distance": 11.230987548828125
+  },
+  {
+    "time": "2026-03-27 14:57:16",
+    "query_name": "s5_10.pgm",
+    "top1_name": "s40",
+    "top1_distance": 6.177469253540039,
+    "top2_name": "s18",
+    "top2_distance": 8.559822082519531
+  },
+  {
+    "time": "2026-03-27 14:57:18",
+    "query_name": "s2_10.pgm",
+    "top1_name": "s2",
+    "top1_distance": 3.595322370529175,
+    "top2_name": "s1",
+    "top2_distance": 11.166097640991211
+  },
+  {
+    "time": "2026-03-27 14:57:21",
+    "query_name": "s7_10.pgm",
+    "top1_name": "s7",
+    "top1_distance": 4.673882007598877,
+    "top2_name": "s36",
+    "top2_distance": 7.34419584274292
+  },
+  {
+    "time": "2026-03-27 14:57:24",
+    "query_name": "s7_9.pgm",
+    "top1_name": "s7",
+    "top1_distance": 3.199629306793213,
+    "top2_name": "s36",
+    "top2_distance": 8.747096061706543
+  },
+  {
+    "time": "2026-03-27 14:57:25",
+    "query_name": "s7_9.pgm",
+    "top1_name": "s7",
+    "top1_distance": 3.199629306793213,
+    "top2_name": "s36",
+    "top2_distance": 8.747096061706543
+  },
+  {
+    "time": "2026-03-27 14:57:26",
+    "query_name": "s7_9.pgm",
+    "top1_name": "s7",
+    "top1_distance": 3.199629306793213,
+    "top2_name": "s36",
+    "top2_distance": 8.747096061706543
+  },
+  {
+    "time": "2026-03-27 14:57:30",
+    "query_name": "s39_9.pgm",
+    "top1_name": "s39",
+    "top1_distance": 6.870952606201172,
+    "top2_name": "s15",
+    "top2_distance": 10.961450576782227
+  },
+  {
+    "time": "2026-03-27 14:57:33",
+    "query_name": "s37_9.pgm",
+    "top1_name": "s37",
+    "top1_distance": 2.7191436290740967,
+    "top2_name": "s28",
+    "top2_distance": 6.8971734046936035
+  },
+  {
+    "time": "2026-03-27 14:57:37",
+    "query_name": "s34_9.pgm",
+    "top1_name": "s34",
+    "top1_distance": 3.7066385746002197,
+    "top2_name": "s22",
+    "top2_distance": 12.810876846313477
+  },
+  {
+    "time": "2026-03-27 14:57:41",
+    "query_name": "s32_9.pgm",
+    "top1_name": "s32",
+    "top1_distance": 4.708456993103027,
+    "top2_name": "s2",
+    "top2_distance": 10.575852394104004
+  },
+  {
+    "time": "2026-03-27 15:08:49",
+    "query_name": "s1_9.pgm",
+    "top1_name": "s1",
+    "top1_distance": 8.431252997829828,
+    "top2_name": "s24",
+    "top2_distance": 13.207582353894281
+  },
+  {
+    "time": "2026-03-27 15:08:54",
+    "query_name": "s1_10.pgm",
+    "top1_name": "s17",
+    "top1_distance": 7.698265693226293,
+    "top2_name": "s1",
+    "top2_distance": 10.212785163576683
+  },
+  {
+    "time": "2026-03-27 15:51:31",
+    "query_name": "s1_9.pgm",
+    "top1_name": "s1",
+    "top1_distance": 8.431252997829828,
+    "top2_name": "s24",
+    "top2_distance": 13.207582353894281
+  },
+  {
+    "time": "2026-03-27 15:51:34",
+    "query_name": "s1_10.pgm",
+    "top1_name": "s17",
+    "top1_distance": 7.698265693226293,
+    "top2_name": "s1",
+    "top2_distance": 10.212785163576683
+  },
+  {
+    "time": "2026-03-27 16:04:22",
+    "query_name": "s2_10.pgm",
+    "top1_name": "s2",
+    "top1_distance": 3.5953225380876948,
+    "top2_name": "s1",
+    "top2_distance": 11.166097132024241
+  },
+  {
+    "time": "2026-03-27 16:14:46",
+    "query_name": "s1_10.pgm",
+    "top1_name": "s17",
+    "top1_distance": 7.698265693226293,
+    "top2_name": "s1",
+    "top2_distance": 10.212785163576683
+  },
+  {
+    "time": "2026-03-27 16:18:06",
+    "query_name": "s8_9.pgm",
+    "top1_name": "s8",
+    "top1_distance": 5.782311214399537,
+    "top2_name": "s11",
+    "top2_distance": 9.591668128300977
+  },
+  {
+    "time": "2026-03-27 16:18:20",
+    "query_name": "s8_10.pgm",
+    "top1_name": "s8",
+    "top1_distance": 4.283993255411577,
+    "top2_name": "s11",
+    "top2_distance": 9.374478210224623
+  },
+  {
+    "time": "2026-03-27 18:19:41",
+    "query_name": "s8_9.pgm",
+    "top1_name": "s8",
+    "top1_distance": 5.782311214399537,
+    "top2_name": "s11",
+    "top2_distance": 9.591668128300977
+  },
+  {
+    "time": "2026-03-27 18:20:10",
+    "query_name": "s8_10.pgm",
+    "top1_name": "s8",
+    "top1_distance": 4.283993255411577,
+    "top2_name": "s11",
+    "top2_distance": 9.374478210224623
+  },
+  {
+    "time": "2026-03-27 19:39:21",
+    "query_name": "s8_10.pgm",
+    "top1_name": "s8",
+    "top1_distance": 4.283993255411577,
+    "top2_name": "s11",
+    "top2_distance": 9.374478210224623
+  },
+  {
+    "time": "2026-03-27 19:39:25",
+    "query_name": "s23_10.pgm",
+    "top1_name": "s23",
+    "top1_distance": 3.910630263094478,
+    "top2_name": "s38",
+    "top2_distance": 7.5337963413959645
+  },
+  {
+    "time": "2026-03-30 03:31:49",
+    "query_name": "s1_9.pgm",
+    "top1_name": "s1",
+    "top1_distance": 8.431252997829828,
+    "top2_name": "s24",
+    "top2_distance": 13.207582353894281
+  },
+  {
+    "time": "2026-03-30 03:56:24",
+    "query_name": "s3_9.pgm",
+    "top1_name": "s3",
+    "top1_distance": 6.784932278419444,
+    "top2_name": "s4",
+    "top2_distance": 8.482351801457279
+  },
+  {
+    "time": "2026-03-31 16:10:27",
+    "query_name": "s36_10.pgm",
+    "top1_name": "s36",
+    "top1_distance": 8.179716820588576,
+    "top2_name": "s17",
+    "top2_distance": 8.669112562017844
+  },
+  {
+    "time": "2026-03-31 16:10:40",
+    "query_name": "s36_9.pgm",
+    "top1_name": "s36",
+    "top1_distance": 5.899174877054806,
+    "top2_name": "s17",
+    "top2_distance": 8.903676490334977
+  },
+  {
+    "time": "2026-03-31 16:10:46",
+    "query_name": "s39_9.pgm",
+    "top1_name": "s39",
+    "top1_distance": 6.8709519217262125,
+    "top2_name": "s15",
+    "top2_distance": 10.961449410738602
+  },
+  {
+    "time": "2026-03-31 16:10:50",
+    "query_name": "s19_9.pgm",
+    "top1_name": "s8",
+    "top1_distance": 8.04628947253048,
+    "top2_name": "s11",
+    "top2_distance": 8.071436680857962
+  },
+  {
+    "time": "2026-03-31 16:10:56",
+    "query_name": "s19_10.pgm",
+    "top1_name": "s19",
+    "top1_distance": 4.080625295561755,
+    "top2_name": "s14",
+    "top2_distance": 8.83439093968504
+  },
+  {
+    "time": "2026-03-31 16:11:04",
+    "query_name": "s19_9.pgm",
+    "top1_name": "s8",
+    "top1_distance": 8.04628947253048,
+    "top2_name": "s11",
+    "top2_distance": 8.071436680857962
+  },
+  {
+    "time": "2026-03-31 16:11:39",
+    "query_name": "s16_9.pgm",
+    "top1_name": "s16",
+    "top1_distance": 9.148344549138821,
+    "top2_name": "s1",
+    "top2_distance": 10.192391409015672
+  },
+  {
+    "time": "2026-03-31 16:11:46",
+    "query_name": "s6_9.pgm",
+    "top1_name": "s6",
+    "top1_distance": 6.105301791351943,
+    "top2_name": "s38",
+    "top2_distance": 10.036537793720242
+  },
+  {
+    "time": "2026-04-03 03:45:10",
+    "query_name": "s1_9.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 39.325551210380475,
+    "top2_name": "s16",
+    "top2_metric_value": 37.31955444699329,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 03:45:13",
+    "query_name": "s1_10.pgm",
+    "top1_name": "s17",
+    "top1_metric_value": 39.32282512369996,
+    "top2_name": "s1",
+    "top2_metric_value": 38.32169308935883,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 03:45:22",
+    "query_name": "s4_9.pgm",
+    "top1_name": "s4",
+    "top1_metric_value": 39.325388156106904,
+    "top2_name": "s25",
+    "top2_metric_value": 38.320174487189334,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 03:45:26",
+    "query_name": "s12_10.pgm",
+    "top1_name": "s12",
+    "top1_metric_value": 39.32460309697047,
+    "top2_name": "s5",
+    "top2_metric_value": 38.316964001514485,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 03:45:29",
+    "query_name": "s12_9.pgm",
+    "top1_name": "s12",
+    "top1_metric_value": 39.32403674506141,
+    "top2_name": "s5",
+    "top2_metric_value": 38.31663894303647,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 03:45:31",
+    "query_name": "s14_9.pgm",
+    "top1_name": "s14",
+    "top1_metric_value": 39.32287357940614,
+    "top2_name": "s11",
+    "top2_metric_value": 38.32166496009727,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 03:45:34",
+    "query_name": "s14_10.pgm",
+    "top1_name": "s14",
+    "top1_metric_value": 39.32464403289399,
+    "top2_name": "s28",
+    "top2_metric_value": 37.32261027259748,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 03:45:37",
+    "query_name": "s14_9.pgm",
+    "top1_name": "s14",
+    "top1_metric_value": 39.32287357940614,
+    "top2_name": "s11",
+    "top2_metric_value": 38.32166496009727,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 03:45:43",
+    "query_name": "s14_9.pgm",
+    "top1_name": "s14",
+    "top1_metric_value": 4.6393302770758185,
+    "top2_name": "s22",
+    "top2_metric_value": 9.196816528911643,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 03:45:50",
+    "query_name": "s14_9.pgm",
+    "top1_name": "s14",
+    "top1_metric_value": 39.32287357940614,
+    "top2_name": "s11",
+    "top2_metric_value": 38.32166496009727,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 04:25:43",
+    "query_name": "s2_9.pgm",
+    "top1_name": "s2",
+    "top1_metric_value": 2.2030718326568604,
+    "top2_name": "s15",
+    "top2_metric_value": 2.414527177810669,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 05:10:09",
+    "query_name": "subject01_subject01.wink",
+    "top1_name": "subject01",
+    "top1_metric_value": 14.28730035668791,
+    "top2_name": "subject04",
+    "top2_metric_value": 13.265929196560833,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 05:31:34",
+    "query_name": "yaleB11_yaleB11_P08A-120E+00.pgm",
+    "top1_name": "D:\\VSCode\\hello world\\PCA_facial recognition_system\\data\\耶鲁人脸数据库B\\Yale Face Database B（部分版）\\cropped\\yaleB16",
+    "top1_metric_value": 16.320734916417045,
+    "top2_name": "D:\\VSCode\\hello world\\PCA_facial recognition_system\\data\\耶鲁人脸数据库B\\Yale Face Database B（部分版）\\cropped\\yaleB31",
+    "top2_metric_value": 16.907318688713435,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 15:34:36",
+    "query_name": "ar_00_ar_sub0_img50.npz",
+    "top1_name": "ar_12",
+    "top1_metric_value": 61.332102525461835,
+    "top2_name": "ar_63",
+    "top2_metric_value": 59.33247065574073,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 16:01:46",
+    "query_name": "ar_00_ar_sub0_img49.npz",
+    "top1_name": "ar_48",
+    "top1_metric_value": 61.33039440611714,
+    "top2_name": "ar_20",
+    "top2_metric_value": 61.32989647432151,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 16:02:09",
+    "query_name": "yaleB16_yaleB16_P09A-110E+40.pgm",
+    "top1_name": "yaleB16",
+    "top1_metric_value": 27.321837529195914,
+    "top2_name": "yaleB25",
+    "top2_metric_value": 25.31370956991048,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 16:02:16",
+    "query_name": "yaleB16_yaleB16_P09A-110E+65.pgm",
+    "top1_name": "yaleB33",
+    "top1_metric_value": 27.318716606881637,
+    "top2_name": "yaleB16",
+    "top2_metric_value": 26.323971488588523,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 16:03:42",
+    "query_name": "yaleB16_yaleB16_P09A-110E-20.pgm",
+    "top1_name": "yaleB16",
+    "top1_metric_value": 26.32039857061911,
+    "top2_name": "yaleB25",
+    "top2_metric_value": 26.314173487956385,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 16:03:47",
+    "query_name": "yaleB16_yaleB16_P09A-110E+65.pgm",
+    "top1_name": "yaleB33",
+    "top1_metric_value": 27.318716606881637,
+    "top2_name": "yaleB16",
+    "top2_metric_value": 26.323971488588523,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 16:16:37",
+    "query_name": "yaleB12_yaleB12_P08A-110E+65.pgm",
+    "top1_name": "yaleB38",
+    "top1_metric_value": 3.4827051162719727,
+    "top2_name": "yaleB12",
+    "top2_metric_value": 3.808483362197876,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 16:48:21",
+    "query_name": "ar_00_ar_sub0_img50.npz",
+    "top1_name": "ar_27",
+    "top1_metric_value": 10.95739662246942,
+    "top2_name": "ar_45",
+    "top2_metric_value": 11.050194265509678,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 16:48:46",
+    "query_name": "ar_00_ar_sub0_img48.npz",
+    "top1_name": "ar_18",
+    "top1_metric_value": 2.529781184285106,
+    "top2_name": "ar_01",
+    "top2_metric_value": 7.10637467363221,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 16:50:27",
+    "query_name": "subject01_subject01.sleepy",
+    "top1_name": "subject01",
+    "top1_metric_value": 2.024418091717399,
+    "top2_name": "subject10",
+    "top2_metric_value": 10.747457579436889,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 17:21:28",
+    "query_name": "ar_00_ar_sub0_img47.npz",
+    "top1_name": "ar_20",
+    "top1_metric_value": 1.2038720822306237,
+    "top2_name": "ar_22",
+    "top2_metric_value": 3.341077113599259,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 17:21:40",
+    "query_name": "ar_00_ar_sub0_img48.npz",
+    "top1_name": "ar_18",
+    "top1_metric_value": 2.529781184285106,
+    "top2_name": "ar_01",
+    "top2_metric_value": 7.10637467363221,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 17:26:09",
+    "query_name": "ar_00_ar_sub0_img50.npz",
+    "top1_name": "ar_27",
+    "top1_metric_value": 10.95739662246942,
+    "top2_name": "ar_45",
+    "top2_metric_value": 11.050194265509678,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 17:26:18",
+    "query_name": "yaleB11_yaleB11_P08A-110E+40.pgm",
+    "top1_name": "yaleB11",
+    "top1_metric_value": 5.736040027380367,
+    "top2_name": "yaleB19",
+    "top2_metric_value": 11.76040035725479,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 17:27:02",
+    "query_name": "yaleB17_yaleB17_P08A-110E+65.pgm",
+    "top1_name": "yaleB19",
+    "top1_metric_value": 11.19623541543995,
+    "top2_name": "yaleB17",
+    "top2_metric_value": 11.230516739072728,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 17:28:12",
+    "query_name": "yaleB20_yaleB20_P08A-110E+65.pgm",
+    "top1_name": "yaleB20",
+    "top1_metric_value": 9.990839368873411,
+    "top2_name": "yaleB16",
+    "top2_metric_value": 12.89178114674689,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 17:28:53",
+    "query_name": "yaleB32_yaleB32_P08A-110E+65.pgm",
+    "top1_name": "yaleB32",
+    "top1_metric_value": 15.054236898425014,
+    "top2_name": "yaleB28",
+    "top2_metric_value": 16.74719485445157,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 17:30:27",
+    "query_name": "subject01_subject01.sleepy",
+    "top1_name": "subject01",
+    "top1_metric_value": 2.024418091717399,
+    "top2_name": "subject10",
+    "top2_metric_value": 10.747457579436889,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 17:31:59",
+    "query_name": "s1_9.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 8.431252997829828,
+    "top2_name": "s24",
+    "top2_metric_value": 13.207582353894281,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 21:06:54",
+    "query_name": "yaleB17_yaleB17_P08A-110E+40.pgm",
+    "top1_name": "yaleB17",
+    "top1_metric_value": 8.299415873942323,
+    "top2_name": "yaleB30",
+    "top2_metric_value": 9.623344594479953,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 21:06:59",
+    "query_name": "yaleB22_yaleB22_P08A-110E+40.pgm",
+    "top1_name": "yaleB18",
+    "top1_metric_value": 13.95486459830716,
+    "top2_name": "yaleB23",
+    "top2_metric_value": 14.884640108822232,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 21:07:05",
+    "query_name": "yaleB30_yaleB30_P08A-110E+40.pgm",
+    "top1_name": "yaleB30",
+    "top1_metric_value": 6.160490870843321,
+    "top2_name": "yaleB16",
+    "top2_metric_value": 8.698224507106172,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 21:07:09",
+    "query_name": "yaleB38_yaleB38_P08A-110E+40.pgm",
+    "top1_name": "yaleB38",
+    "top1_metric_value": 8.317700220555661,
+    "top2_name": "yaleB13",
+    "top2_metric_value": 9.975311912731689,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 21:07:13",
+    "query_name": "yaleB12_yaleB12_P08A-110E+40.pgm",
+    "top1_name": "yaleB12",
+    "top1_metric_value": 4.398826744217512,
+    "top2_name": "yaleB13",
+    "top2_metric_value": 13.958770015610826,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 21:07:18",
+    "query_name": "yaleB12_yaleB12_P08A-110E-20.pgm",
+    "top1_name": "yaleB12",
+    "top1_metric_value": 1.1658272485455914,
+    "top2_name": "yaleB13",
+    "top2_metric_value": 15.146639325864603,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 21:08:04",
+    "query_name": "yaleB11_yaleB11_P08A-110E-20.pgm",
+    "top1_name": "yaleB11",
+    "top1_metric_value": 1.1968215438616254,
+    "top2_name": "yaleB12",
+    "top2_metric_value": 15.337348305296905,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 21:08:13",
+    "query_name": "yaleB11_yaleB11_P08A-120E+00.pgm",
+    "top1_name": "yaleB11",
+    "top1_metric_value": 7.1755617795646085,
+    "top2_name": "yaleB19",
+    "top2_metric_value": 11.770237263688356,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 21:08:17",
+    "query_name": "yaleB11_yaleB11_P08A-110E+65.pgm",
+    "top1_name": "yaleB11",
+    "top1_metric_value": 9.372809240975627,
+    "top2_name": "yaleB12",
+    "top2_metric_value": 13.810528798238904,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 21:08:23",
+    "query_name": "yaleB36_yaleB36_P08A-110E+65.pgm",
+    "top1_name": "yaleB36",
+    "top1_metric_value": 10.77638348119073,
+    "top2_name": "yaleB37",
+    "top2_metric_value": 13.04154491370196,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 21:08:27",
+    "query_name": "yaleB36_yaleB36_P08A-110E+40.pgm",
+    "top1_name": "yaleB36",
+    "top1_metric_value": 7.819485775710167,
+    "top2_name": "yaleB11",
+    "top2_metric_value": 13.234219254904383,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 21:08:29",
+    "query_name": "yaleB36_yaleB36_P08A-120E+00.pgm",
+    "top1_name": "yaleB36",
+    "top1_metric_value": 7.479104002460844,
+    "top2_name": "yaleB37",
+    "top2_metric_value": 11.259254663420288,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 21:08:33",
+    "query_name": "yaleB33_yaleB33_P08A-120E+00.pgm",
+    "top1_name": "yaleB18",
+    "top1_metric_value": 10.251349862252669,
+    "top2_name": "yaleB19",
+    "top2_metric_value": 11.292360832416986,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 21:08:37",
+    "query_name": "yaleB24_yaleB24_P08A-120E+00.pgm",
+    "top1_name": "yaleB24",
+    "top1_metric_value": 6.60314016781796,
+    "top2_name": "yaleB30",
+    "top2_metric_value": 10.886842701911592,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 21:08:41",
+    "query_name": "yaleB24_yaleB24_P08A-110E+40.pgm",
+    "top1_name": "yaleB24",
+    "top1_metric_value": 8.408940026269885,
+    "top2_name": "yaleB30",
+    "top2_metric_value": 10.309494619923704,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 21:08:45",
+    "query_name": "yaleB12_yaleB12_P08A-110E+40.pgm",
+    "top1_name": "yaleB12",
+    "top1_metric_value": 4.398826744217512,
+    "top2_name": "yaleB13",
+    "top2_metric_value": 13.958770015610826,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 21:08:50",
+    "query_name": "yaleB12_yaleB12_P08A-120E+00.pgm",
+    "top1_name": "yaleB12",
+    "top1_metric_value": 6.263614260656785,
+    "top2_name": "yaleB13",
+    "top2_metric_value": 13.732270243109708,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 21:08:54",
+    "query_name": "yaleB11_yaleB11_P08A-120E+00.pgm",
+    "top1_name": "yaleB11",
+    "top1_metric_value": 7.1755617795646085,
+    "top2_name": "yaleB19",
+    "top2_metric_value": 11.770237263688356,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 21:08:58",
+    "query_name": "yaleB16_yaleB16_P09A-120E+00.pgm",
+    "top1_name": "yaleB16",
+    "top1_metric_value": 8.85317567302906,
+    "top2_name": "yaleB20",
+    "top2_metric_value": 11.510645498084273,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 21:09:09",
+    "query_name": "yaleB16_yaleB16_P09A-120E+00.pgm",
+    "top1_name": "yaleB16",
+    "top1_metric_value": 27.32397532297588,
+    "top2_name": "yaleB21",
+    "top2_metric_value": 26.314627863285356,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 21:09:16",
+    "query_name": "yaleB37_yaleB37_P08A-120E+00.pgm",
+    "top1_name": "yaleB37",
+    "top1_metric_value": 27.323730087588377,
+    "top2_name": "yaleB32",
+    "top2_metric_value": 26.3159934951397,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 21:09:19",
+    "query_name": "yaleB37_yaleB37_P08A-110E+65.pgm",
+    "top1_name": "yaleB37",
+    "top1_metric_value": 27.32335634327862,
+    "top2_name": "yaleB28",
+    "top2_metric_value": 26.320647681557986,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 21:09:24",
+    "query_name": "yaleB37_yaleB37_P08A-110E+40.pgm",
+    "top1_name": "yaleB37",
+    "top1_metric_value": 27.319214636137467,
+    "top2_name": "yaleB32",
+    "top2_metric_value": 26.315242853202896,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 21:09:27",
+    "query_name": "yaleB37_yaleB37_P08A-120E+00.pgm",
+    "top1_name": "yaleB37",
+    "top1_metric_value": 27.323730087588377,
+    "top2_name": "yaleB32",
+    "top2_metric_value": 26.3159934951397,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 21:09:31",
+    "query_name": "yaleB37_yaleB37_P08A-110E-20.pgm",
+    "top1_name": "yaleB37",
+    "top1_metric_value": 27.323837911485455,
+    "top2_name": "yaleB32",
+    "top2_metric_value": 26.31106945036781,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 21:09:35",
+    "query_name": "yaleB37_yaleB37_P08A-130E+20.pgm",
+    "top1_name": "yaleB37",
+    "top1_metric_value": 27.32149486825803,
+    "top2_name": "yaleB11",
+    "top2_metric_value": 26.31272851132881,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 21:09:41",
+    "query_name": "yaleB38_yaleB38_P08A-130E+20.pgm",
+    "top1_name": "yaleB38",
+    "top1_metric_value": 27.321396306187143,
+    "top2_name": "yaleB19",
+    "top2_metric_value": 25.320374071173458,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 21:09:44",
+    "query_name": "yaleB38_yaleB38_P08A-110E+65.pgm",
+    "top1_name": "yaleB38",
+    "top1_metric_value": 27.323154399000398,
+    "top2_name": "yaleB13",
+    "top2_metric_value": 26.319115433289124,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 21:09:48",
+    "query_name": "yaleB38_yaleB38_P08A-110E-20.pgm",
+    "top1_name": "yaleB38",
+    "top1_metric_value": 27.322551006468863,
+    "top2_name": "yaleB17",
+    "top2_metric_value": 26.317693612138566,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 21:09:53",
+    "query_name": "yaleB38_yaleB38_P08A-120E+00.pgm",
+    "top1_name": "yaleB38",
+    "top1_metric_value": 27.322213561501513,
+    "top2_name": "yaleB16",
+    "top2_metric_value": 26.32058798879978,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 21:09:56",
+    "query_name": "yaleB38_yaleB38_P08A-130E+20.pgm",
+    "top1_name": "yaleB38",
+    "top1_metric_value": 27.321396306187143,
+    "top2_name": "yaleB19",
+    "top2_metric_value": 25.320374071173458,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 21:10:03",
+    "query_name": "yaleB39_yaleB39_P08A-130E+20.pgm",
+    "top1_name": "yaleB39",
+    "top1_metric_value": 27.322731764676618,
+    "top2_name": "yaleB16",
+    "top2_metric_value": 26.32294171868518,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 21:10:07",
+    "query_name": "yaleB39_yaleB39_P08A-110E-20.pgm",
+    "top1_name": "yaleB39",
+    "top1_metric_value": 27.319527741549642,
+    "top2_name": "yaleB16",
+    "top2_metric_value": 26.321647552722126,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 21:10:11",
+    "query_name": "yaleB39_yaleB39_P08A-110E+40.pgm",
+    "top1_name": "yaleB39",
+    "top1_metric_value": 27.318228209950608,
+    "top2_name": "yaleB31",
+    "top2_metric_value": 26.305001709092313,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 21:10:15",
+    "query_name": "yaleB15_yaleB15_P08A-110E+40.pgm",
+    "top1_name": "yaleB15",
+    "top1_metric_value": 26.316854276581253,
+    "top2_name": "yaleB11",
+    "top2_metric_value": 26.30843981017845,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 21:10:19",
+    "query_name": "yaleB15_yaleB15_P08A-110E-20.pgm",
+    "top1_name": "yaleB15",
+    "top1_metric_value": 27.320547764471176,
+    "top2_name": "yaleB16",
+    "top2_metric_value": 25.318436588894496,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 21:10:50",
+    "query_name": "ar_00_ar_sub0_img47.npz",
+    "top1_name": "ar_20",
+    "top1_metric_value": 64.32836063103515,
+    "top2_name": "ar_22",
+    "top2_metric_value": 63.32729099575191,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 21:10:58",
+    "query_name": "ar_00_ar_sub0_img50.npz",
+    "top1_name": "ar_13",
+    "top1_metric_value": 61.33076586239991,
+    "top2_name": "ar_12",
+    "top2_metric_value": 60.32947862171488,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 21:11:03",
+    "query_name": "ar_00_ar_sub0_img50.npz",
+    "top1_name": "ar_13",
+    "top1_metric_value": 61.33076586239991,
+    "top2_name": "ar_12",
+    "top2_metric_value": 60.32947862171488,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 21:11:07",
+    "query_name": "ar_05_ar_sub5_img50.npz",
+    "top1_name": "ar_08",
+    "top1_metric_value": 63.32989479963554,
+    "top2_name": "ar_20",
+    "top2_metric_value": 61.330152445674464,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 21:11:15",
+    "query_name": "ar_16_ar_sub16_img50.npz",
+    "top1_name": "ar_61",
+    "top1_metric_value": 60.32943578801848,
+    "top2_name": "ar_28",
+    "top2_metric_value": 60.328398156004816,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-04-03 22:06:51",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 9.41488823940449,
+    "top2_name": "s24",
+    "top2_metric_value": 10.929876474389996,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 22:06:52",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 9.41488823940449,
+    "top2_name": "s24",
+    "top2_metric_value": 10.929876474389996,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 22:07:09",
+    "query_name": "subject04_subject04.sleepy",
+    "top1_name": "subject04",
+    "top1_metric_value": 1.4428651790301186,
+    "top2_name": "subject12",
+    "top2_metric_value": 11.249100980732903,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-03 22:07:16",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 9.41488823940449,
+    "top2_name": "s24",
+    "top2_metric_value": 10.929876474389996,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-04 02:00:07",
+    "query_name": "yaleB11_yaleB11_P08A-110E+40.pgm",
+    "top1_name": "yaleB11",
+    "top1_metric_value": 5.698826357866727,
+    "top2_name": "yaleB26",
+    "top2_metric_value": 8.275457119972618,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-10 15:11:11",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 2.3829188346862793,
+    "top2_name": "s16",
+    "top2_metric_value": 3.1775522232055664,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-18 23:44:55",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 0.20733341278881107,
+    "top2_name": "s24",
+    "top2_metric_value": 0.23611163423103346,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-18 23:45:42",
+    "query_name": "subject01_subject01.sleepy",
+    "top1_name": "subject01",
+    "top1_metric_value": 0.04502335579854436,
+    "top2_name": "subject10",
+    "top2_metric_value": 0.23631477503333298,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-19 02:48:56",
+    "query_name": "ar_00_ar_sub0_img47.npz",
+    "top1_name": "ar_50",
+    "top1_metric_value": 0.7585555759294885,
+    "top2_name": "ar_20",
+    "top2_metric_value": 1.217493386938177,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-19 03:27:53",
+    "query_name": "s1_25.jpg",
+    "top1_name": "s1",
+    "top1_metric_value": 5.8660871064846445,
+    "top2_name": "s47",
+    "top2_metric_value": 6.185474118202076,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-19 03:28:07",
+    "query_name": "s1_26.jpg",
+    "top1_name": "s31",
+    "top1_metric_value": 6.342443362763422,
+    "top2_name": "s39",
+    "top2_metric_value": 6.539453763941077,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-19 03:28:21",
+    "query_name": "s5_26.jpg",
+    "top1_name": "s5",
+    "top1_metric_value": 7.077194602220265,
+    "top2_name": "s72",
+    "top2_metric_value": 7.217261786705794,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-19 03:28:28",
+    "query_name": "s5_24.jpg",
+    "top1_name": "s59",
+    "top1_metric_value": 6.61948188169933,
+    "top2_name": "s66",
+    "top2_metric_value": 6.712436447596201,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-04-24 16:41:45",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 2.026437282562256,
+    "top2_name": "s16",
+    "top2_metric_value": 2.4194130897521973,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-03 00:12:51",
+    "query_name": "s3_9.pgm",
+    "top1_name": "s3",
+    "top1_metric_value": 3.056128706824192,
+    "top2_name": "s4",
+    "top2_metric_value": 4.0132757740808,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-03 00:13:20",
+    "query_name": "s3_10.pgm",
+    "top1_name": "s3",
+    "top1_metric_value": 0.05565049011707253,
+    "top2_name": "s18",
+    "top2_metric_value": 0.08774477653464807,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-03 00:26:34",
+    "query_name": "s1_9.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 6.235048996129125,
+    "top2_name": "s1",
+    "top2_metric_value": 7.304551684543912,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-05 14:05:17",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 1.815746545791626,
+    "top2_name": "s16",
+    "top2_metric_value": 1.8646214008331299,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-05 14:08:28",
+    "query_name": "subject13_subject13.sleepy",
+    "top1_name": "subject13",
+    "top1_metric_value": 0.5600504339456209,
+    "top2_name": "subject13",
+    "top2_metric_value": 1.242294160598642,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-05 16:58:49",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 4.056548428391437,
+    "top2_name": "s16",
+    "top2_metric_value": 5.531873968226839,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-05 16:58:52",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 4.056548428391437,
+    "top2_name": "s16",
+    "top2_metric_value": 5.531873968226839,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-05 17:19:44",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 4.056548428391437,
+    "top2_name": "s16",
+    "top2_metric_value": 5.531873968226839,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-05 17:19:48",
+    "query_name": "s1_9.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 6.235048996129123,
+    "top2_name": "s1",
+    "top2_metric_value": 7.304551684543918,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-05 17:22:14",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 4.056548428391437,
+    "top2_name": "s16",
+    "top2_metric_value": 5.531873968226839,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-05 17:22:15",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 4.056548428391437,
+    "top2_name": "s16",
+    "top2_metric_value": 5.531873968226839,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-05 18:44:22",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 4.056548428391437,
+    "top2_name": "s16",
+    "top2_metric_value": 5.531873968226839,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-05 18:49:32",
+    "query_name": "subject01_subject01.sleepy",
+    "top1_name": "subject01",
+    "top1_metric_value": 3.812035004287635,
+    "top2_name": "subject10",
+    "top2_metric_value": 2.5938924361852247,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-05 18:52:51",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 2.657796286621799,
+    "top2_name": "s16",
+    "top2_metric_value": 1.9021646773995853,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-05 18:52:57",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s16",
+    "top1_metric_value": 0.399835119074945,
+    "top2_name": "s1",
+    "top2_metric_value": 0.35016157088140015,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-05 18:54:03",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s16",
+    "top1_metric_value": 0.399835119074945,
+    "top2_name": "s1",
+    "top2_metric_value": 0.35016157088140015,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-05 18:57:38",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s16",
+    "top1_metric_value": 0.399835119074945,
+    "top2_name": "s1",
+    "top2_metric_value": 0.35016157088140015,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-05 18:58:23",
+    "query_name": "s1_10.pgm",
+    "top1_name": "s16",
+    "top1_metric_value": 0.3223421650208285,
+    "top2_name": "s17",
+    "top2_metric_value": 0.28197681180397627,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-05 20:32:45",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 10.52954346060545,
+    "top2_name": "s1",
+    "top2_metric_value": 11.401320256960963,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-05 21:40:46",
+    "query_name": "s1_22.jpg",
+    "top1_name": "s32",
+    "top1_metric_value": 0.10646240436742957,
+    "top2_name": "s1",
+    "top2_metric_value": 0.14217378252131546,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-05 21:46:37",
+    "query_name": "s6_26.jpg",
+    "top1_name": "s56",
+    "top1_metric_value": 0.15936294979812626,
+    "top2_name": "s63",
+    "top2_metric_value": 0.1652479229895298,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-05 21:46:56",
+    "query_name": "s25_23.jpg",
+    "top1_name": "s12",
+    "top1_metric_value": 0.14709553169885273,
+    "top2_name": "s14",
+    "top2_metric_value": 0.15725363443902615,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-05 21:47:27",
+    "query_name": "s16_22.jpg",
+    "top1_name": "s16",
+    "top1_metric_value": 0.12592237051844354,
+    "top2_name": "s17",
+    "top2_metric_value": 0.13162734539636883,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-05 22:08:28",
+    "query_name": "s16_22.jpg",
+    "top1_name": "s16",
+    "top1_metric_value": 0.0432742655630813,
+    "top2_name": "s17",
+    "top2_metric_value": 0.04717552891636988,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-05 22:09:42",
+    "query_name": "s16_22.jpg",
+    "top1_name": "s16",
+    "top1_metric_value": 0.20713527157445769,
+    "top2_name": "s17",
+    "top2_metric_value": 0.21586474767238278,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-05 22:12:39",
+    "query_name": "s16_22.jpg",
+    "top1_name": "s21",
+    "top1_metric_value": 0.6683623666848794,
+    "top2_name": "s42",
+    "top2_metric_value": 0.5774582238125092,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-05 22:12:48",
+    "query_name": "s14_22.jpg",
+    "top1_name": "s14",
+    "top1_metric_value": 0.7275801446438709,
+    "top2_name": "s42",
+    "top2_metric_value": 0.6736954374859933,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-05 22:21:34",
+    "query_name": "s14_22.jpg",
+    "top1_name": "s14",
+    "top1_metric_value": 0.9913162417440112,
+    "top2_name": "s29",
+    "top2_metric_value": 0.6621162846864775,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-05 22:27:38",
+    "query_name": "s14_22.jpg",
+    "top1_name": "s14",
+    "top1_metric_value": 2.5236414686610584,
+    "top2_name": "s3",
+    "top2_metric_value": 1.3403206329063106,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-05 22:37:51",
+    "query_name": "s14_22.jpg",
+    "top1_name": "s14",
+    "top1_metric_value": 17.55857386533606,
+    "top2_name": "s29",
+    "top2_metric_value": 23.644042969873635,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-05 22:39:58",
+    "query_name": "s14_22.jpg",
+    "top1_name": "s14",
+    "top1_metric_value": 17.55857386533606,
+    "top2_name": "s29",
+    "top2_metric_value": 23.644042969873635,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-05 22:41:11",
+    "query_name": "s14_22.jpg",
+    "top1_name": "s14",
+    "top1_metric_value": 5.584746551683133,
+    "top2_name": "s29",
+    "top2_metric_value": 5.956221664079649,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-05 22:42:59",
+    "query_name": "yaleB11_yaleB11_P08A-110E+40.pgm",
+    "top1_name": "yaleB11",
+    "top1_metric_value": 6.898298715240781,
+    "top2_name": "yaleB11",
+    "top2_metric_value": 7.328705040833854,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-05 22:45:56",
+    "query_name": "yaleB11_yaleB11_P08A-110E+40.pgm",
+    "top1_name": "yaleB11",
+    "top1_metric_value": 3.8665531113530163,
+    "top2_name": "yaleB36",
+    "top2_metric_value": 2.4053831886969252,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-05 23:08:03",
+    "query_name": "yaleB11_yaleB11_P08A-110E+40.pgm",
+    "top1_name": "yaleB11",
+    "top1_metric_value": 6.898298715240781,
+    "top2_name": "yaleB11",
+    "top2_metric_value": 7.328705040833854,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-06 05:18:24",
+    "query_name": "yaleB11_yaleB11_P08A-110E+40.pgm",
+    "top1_name": "yaleB11",
+    "top1_metric_value": 0.1508106493517209,
+    "top2_name": "yaleB11",
+    "top2_metric_value": 0.1682025299830389,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-06 05:42:57",
+    "query_name": "yaleB11_yaleB11_P08A-110E+40.pgm",
+    "top1_name": "yaleB11",
+    "top1_metric_value": 0.24450792243010439,
+    "top2_name": "yaleB11",
+    "top2_metric_value": 0.2691046270657846,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-06 17:03:07",
+    "query_name": "yaleB11_yaleB11_P08A-110E+40.pgm",
+    "top1_name": "yaleB31",
+    "top1_metric_value": 0.26900965138958194,
+    "top2_name": "yaleB25",
+    "top2_metric_value": 0.17397893996505898,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-06 17:03:17",
+    "query_name": "yaleB11_yaleB11_P08A-110E-20.pgm",
+    "top1_name": "yaleB31",
+    "top1_metric_value": 0.26809949591857996,
+    "top2_name": "yaleB27",
+    "top2_metric_value": 0.18702485005029026,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-06 20:26:28",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s16",
+    "top1_metric_value": 0.39226039775703747,
+    "top2_name": "s1",
+    "top2_metric_value": 0.36312374013143506,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-07 05:47:09",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 9.940583887526026,
+    "top2_name": "s1",
+    "top2_metric_value": 10.504194462611776,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-07 20:36:33",
+    "query_name": "yaleB11_yaleB11_P08A-110E+40.pgm",
+    "top1_name": "yaleB38",
+    "top1_metric_value": 36.78826219057709,
+    "top2_name": "yaleB38",
+    "top2_metric_value": 39.234475187955525,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-07 23:19:35",
+    "query_name": "yaleB01_yaleB01_P00A-110E+40.png",
+    "top1_name": "yaleB01",
+    "top1_metric_value": 1.5121904309243592,
+    "top2_name": "yaleB38",
+    "top2_metric_value": 0.48751522161387706,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 00:02:11",
+    "query_name": "yaleB01_yaleB01_P00A-110E+40.png",
+    "top1_name": "yaleB01",
+    "top1_metric_value": 54.57944300402661,
+    "top2_name": "yaleB20",
+    "top2_metric_value": 73.9598733787434,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-08 00:58:07",
+    "query_name": "s1_22.jpg",
+    "top1_name": "s1",
+    "top1_metric_value": 36.625452915854964,
+    "top2_name": "s32",
+    "top2_metric_value": 43.174798318627936,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-08 01:01:04",
+    "query_name": "subject01_subject01.sleepy",
+    "top1_name": "subject01",
+    "top1_metric_value": 2.1555969759625686,
+    "top2_name": "subject01",
+    "top2_metric_value": 2.8088039033993812,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-08 01:04:29",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 34.39096995817598,
+    "top2_name": "s1",
+    "top2_metric_value": 36.46907966085998,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-08 01:18:47",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 10.52954346060545,
+    "top2_name": "s1",
+    "top2_metric_value": 11.401320256960963,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-08 01:20:20",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 0.9436265026893702,
+    "top2_name": "s24",
+    "top2_metric_value": 0.7124719092188947,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:20:57",
+    "query_name": "subject01_subject01.sleepy",
+    "top1_name": "subject01",
+    "top1_metric_value": 1.6005355644901942,
+    "top2_name": "subject01",
+    "top2_metric_value": 1.7125133077537884,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-08 01:21:52",
+    "query_name": "subject01_subject01.sleepy",
+    "top1_name": "subject01",
+    "top1_metric_value": 2.570878119475475,
+    "top2_name": "subject15",
+    "top2_metric_value": 0.16263762405324095,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:25:04",
+    "query_name": "yaleB01_yaleB01_P00A-110E+40.png",
+    "top1_name": "yaleB01",
+    "top1_metric_value": 2.830059544286671,
+    "top2_name": "yaleB01",
+    "top2_metric_value": 3.5275356633438846,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-08 01:28:11",
+    "query_name": "yaleB01_yaleB01_P00A-110E+40.png",
+    "top1_name": "yaleB01",
+    "top1_metric_value": 2.1648971026387516,
+    "top2_name": "yaleB19",
+    "top2_metric_value": 0.9444030728805708,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:31:39",
+    "query_name": "subject01_subject01.sleepy",
+    "top1_name": "subject01",
+    "top1_metric_value": 2.570878119475475,
+    "top2_name": "subject15",
+    "top2_metric_value": 0.16263762405324095,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:32:48",
+    "query_name": "s1_22.jpg",
+    "top1_name": "s32",
+    "top1_metric_value": 4.764852624874505,
+    "top2_name": "s1",
+    "top2_metric_value": 6.462631831574453,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-08 01:35:10",
+    "query_name": "s1_22.jpg",
+    "top1_name": "s32",
+    "top1_metric_value": 4.764852624874505,
+    "top2_name": "s1",
+    "top2_metric_value": 6.462631831574453,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-08 01:35:56",
+    "query_name": "s1_22.jpg",
+    "top1_name": "s1",
+    "top1_metric_value": 1.736334096555909,
+    "top2_name": "s47",
+    "top2_metric_value": 1.0105824404221044,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:37:24",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 0.7485636509237324,
+    "top2_name": "s16",
+    "top2_metric_value": 0.793912062670109,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-08 01:40:01",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 9.375470793373628,
+    "top2_name": "s1",
+    "top2_metric_value": 10.004518013121194,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-08 01:41:22",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s16",
+    "top1_metric_value": 0.0015389849591409648,
+    "top2_name": "s16",
+    "top2_metric_value": 0.001720207465146813,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-08 01:41:31",
+    "query_name": "s2_8.pgm",
+    "top1_name": "s2",
+    "top1_metric_value": 0.0002845676865079989,
+    "top2_name": "s2",
+    "top2_metric_value": 0.0005098614743052804,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-08 01:42:31",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 1.7294384685358957,
+    "top2_name": "s24",
+    "top2_metric_value": 0.4096865122682827,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:43:55",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 1.3561070925215886,
+    "top2_name": "s24",
+    "top2_metric_value": 0.46596565596360096,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:45:13",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 1.682590102646756,
+    "top2_name": "s13",
+    "top2_metric_value": 1.3712216860003223,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:46:26",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 1.682590102646756,
+    "top2_name": "s13",
+    "top2_metric_value": 1.3712216860003223,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:47:36",
+    "query_name": "subject01_subject01.sleepy",
+    "top1_name": "subject01",
+    "top1_metric_value": 1.1483640281036043,
+    "top2_name": "subject02",
+    "top2_metric_value": -0.02383449029354027,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:48:37",
+    "query_name": "subject01_subject01.sleepy",
+    "top1_name": "subject01",
+    "top1_metric_value": 2.5652579222936325,
+    "top2_name": "subject10",
+    "top2_metric_value": 0.18536428497958465,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:50:03",
+    "query_name": "subject01_subject01.sleepy",
+    "top1_name": "subject07",
+    "top1_metric_value": 0.406665828756709,
+    "top2_name": "subject03",
+    "top2_metric_value": 0.3672768544440702,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:50:11",
+    "query_name": "subject05_subject05.sleepy",
+    "top1_name": "subject09",
+    "top1_metric_value": 0.5185458261294948,
+    "top2_name": "subject13",
+    "top2_metric_value": 0.4664720451168697,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:50:16",
+    "query_name": "subject07_subject07.sleepy",
+    "top1_name": "subject09",
+    "top1_metric_value": 0.4420004062964023,
+    "top2_name": "subject07",
+    "top2_metric_value": 0.43065282038095865,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:50:24",
+    "query_name": "subject13_subject13.sleepy",
+    "top1_name": "subject09",
+    "top1_metric_value": 0.4642677017628259,
+    "top2_name": "subject07",
+    "top2_metric_value": 0.41646372973135964,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:50:30",
+    "query_name": "subject14_subject14.sleepy",
+    "top1_name": "subject09",
+    "top1_metric_value": 0.5504656092782434,
+    "top2_name": "subject07",
+    "top2_metric_value": 0.4892964913219635,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:50:35",
+    "query_name": "subject14_subject14.surprised",
+    "top1_name": "subject09",
+    "top1_metric_value": 0.5273199123854312,
+    "top2_name": "subject07",
+    "top2_metric_value": 0.46059714564373944,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:50:41",
+    "query_name": "subject01_subject01.surprised",
+    "top1_name": "subject11",
+    "top1_metric_value": 0.39753817577383904,
+    "top2_name": "subject07",
+    "top2_metric_value": 0.38619227176701654,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:50:45",
+    "query_name": "subject01_subject01.wink",
+    "top1_name": "subject07",
+    "top1_metric_value": 0.3955748081249454,
+    "top2_name": "subject11",
+    "top2_metric_value": 0.3848333242836131,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:50:51",
+    "query_name": "subject04_subject04.wink",
+    "top1_name": "subject11",
+    "top1_metric_value": 0.38701007439621693,
+    "top2_name": "subject07",
+    "top2_metric_value": 0.33971215192305715,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:50:58",
+    "query_name": "subject04_subject04.surprised",
+    "top1_name": "subject11",
+    "top1_metric_value": 0.37202211426559567,
+    "top2_name": "subject07",
+    "top2_metric_value": 0.32977067925696,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:51:04",
+    "query_name": "subject14_subject14.surprised",
+    "top1_name": "subject09",
+    "top1_metric_value": 0.5273199123854312,
+    "top2_name": "subject07",
+    "top2_metric_value": 0.46059714564373944,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:51:11",
+    "query_name": "subject11_subject11.surprised",
+    "top1_name": "subject07",
+    "top1_metric_value": 0.4017895648969686,
+    "top2_name": "subject09",
+    "top2_metric_value": 0.3747017143461472,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:51:16",
+    "query_name": "subject11_subject11.wink",
+    "top1_name": "subject07",
+    "top1_metric_value": 0.43331259706940883,
+    "top2_name": "subject09",
+    "top2_metric_value": 0.37440955967744416,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:51:26",
+    "query_name": "subject08_subject08.wink",
+    "top1_name": "subject03",
+    "top1_metric_value": 0.5222589862163104,
+    "top2_name": "subject10",
+    "top2_metric_value": 0.46711438711012737,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:51:32",
+    "query_name": "subject08_subject08.sleepy",
+    "top1_name": "subject07",
+    "top1_metric_value": 0.48937584114439525,
+    "top2_name": "subject03",
+    "top2_metric_value": 0.46648287188649956,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:51:38",
+    "query_name": "subject05_subject05.sleepy",
+    "top1_name": "subject09",
+    "top1_metric_value": 0.5185458261294948,
+    "top2_name": "subject13",
+    "top2_metric_value": 0.4664720451168697,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:51:44",
+    "query_name": "subject05_subject05.surprised",
+    "top1_name": "subject09",
+    "top1_metric_value": 0.5245394176748908,
+    "top2_name": "subject13",
+    "top2_metric_value": 0.48642555676540256,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:51:49",
+    "query_name": "subject12_subject12.surprised",
+    "top1_name": "subject02",
+    "top1_metric_value": 0.6717182089891648,
+    "top2_name": "subject04",
+    "top2_metric_value": 0.6198305654815799,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:51:55",
+    "query_name": "subject12_subject12.sleepy",
+    "top1_name": "subject10",
+    "top1_metric_value": 0.5906222042426656,
+    "top2_name": "subject04",
+    "top2_metric_value": 0.4815874838733485,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:52:01",
+    "query_name": "subject14_subject14.sleepy",
+    "top1_name": "subject09",
+    "top1_metric_value": 0.5504656092782434,
+    "top2_name": "subject07",
+    "top2_metric_value": 0.4892964913219635,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:52:06",
+    "query_name": "subject14_subject14.wink",
+    "top1_name": "subject09",
+    "top1_metric_value": 0.5583381536073938,
+    "top2_name": "subject07",
+    "top2_metric_value": 0.48457672175159877,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:52:12",
+    "query_name": "subject02_subject02.wink",
+    "top1_name": "subject02",
+    "top1_metric_value": 1.2182655608080175,
+    "top2_name": "subject04",
+    "top2_metric_value": 0.9906736021646168,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 01:54:34",
+    "query_name": "subject01_subject01.sleepy",
+    "top1_name": "subject01",
+    "top1_metric_value": 0.10422002424675514,
+    "top2_name": "subject01",
+    "top2_metric_value": 0.11377608342484855,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-08 01:55:04",
+    "query_name": "subject01_subject01.sleepy",
+    "top1_name": "subject01",
+    "top1_metric_value": 1.604769647365205,
+    "top2_name": "subject01",
+    "top2_metric_value": 1.760245144550314,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-08 01:55:46",
+    "query_name": "subject01_subject01.sleepy",
+    "top1_name": "subject01",
+    "top1_metric_value": 6.448731739795676e-05,
+    "top2_name": "subject01",
+    "top2_metric_value": 0.00012755318484210674,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-08 02:02:31",
+    "query_name": "yaleB01_yaleB01_P00A-110E+40.png",
+    "top1_name": "yaleB01",
+    "top1_metric_value": 1.7070083522051664,
+    "top2_name": "yaleB01",
+    "top2_metric_value": 2.1114312603599195,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-08 02:07:07",
+    "query_name": "yaleB01_yaleB01_P00A-110E+40.png",
+    "top1_name": "yaleB01",
+    "top1_metric_value": 0.21395728434149808,
+    "top2_name": "yaleB01",
+    "top2_metric_value": 0.2873421612071302,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-08 02:08:27",
+    "query_name": "yaleB01_yaleB01_P00A-110E+40.png",
+    "top1_name": "yaleB01",
+    "top1_metric_value": 0.21395728434149808,
+    "top2_name": "yaleB01",
+    "top2_metric_value": 0.2873421612071302,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-08 02:11:20",
+    "query_name": "yaleB01_yaleB01_P00A-110E+40.png",
+    "top1_name": "yaleB01",
+    "top1_metric_value": 0.005249004574712088,
+    "top2_name": "yaleB20",
+    "top2_metric_value": 0.005428718903566544,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-08 02:15:07",
+    "query_name": "yaleB01_yaleB01_P00A-110E+40.png",
+    "top1_name": "yaleB01",
+    "top1_metric_value": 1.5121904309243592,
+    "top2_name": "yaleB38",
+    "top2_metric_value": 0.48751522161387706,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 02:15:39",
+    "query_name": "yaleB01_yaleB01_P00A-110E+40.png",
+    "top1_name": "yaleB01",
+    "top1_metric_value": 1.5121904309243592,
+    "top2_name": "yaleB38",
+    "top2_metric_value": 0.48751522161387706,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 02:19:18",
+    "query_name": "yaleB01_yaleB01_P00A-110E+40.png",
+    "top1_name": "yaleB01",
+    "top1_metric_value": 1.933660293719848,
+    "top2_name": "yaleB38",
+    "top2_metric_value": 1.0015806715862219,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 02:20:13",
+    "query_name": "yaleB01_yaleB01_P00A-110E+40.png",
+    "top1_name": "yaleB01",
+    "top1_metric_value": 1.933660293719848,
+    "top2_name": "yaleB38",
+    "top2_metric_value": 1.0015806715862219,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 02:23:12",
+    "query_name": "yaleB01_yaleB01_P00A-110E+40.png",
+    "top1_name": "yaleB01",
+    "top1_metric_value": 1.2706019817736096,
+    "top2_name": "yaleB21",
+    "top2_metric_value": 0.5529876391686891,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-08 02:25:57",
+    "query_name": "s1_22.jpg",
+    "top1_name": "s32",
+    "top1_metric_value": 0.3598355542113651,
+    "top2_name": "s1",
+    "top2_metric_value": 0.5088059029900551,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-08 02:29:28",
+    "query_name": "s1_22.jpg",
+    "top1_name": "s32",
+    "top1_metric_value": 0.3598355542113651,
+    "top2_name": "s1",
+    "top2_metric_value": 0.5088059029900551,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-08 02:30:33",
+    "query_name": "s1_22.jpg",
+    "top1_name": "s32",
+    "top1_metric_value": 3.75307733425482,
+    "top2_name": "s1",
+    "top2_metric_value": 5.1611772756202825,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-08 02:32:21",
+    "query_name": "s1_22.jpg",
+    "top1_name": "s32",
+    "top1_metric_value": 0.002532097255914175,
+    "top2_name": "s1",
+    "top2_metric_value": 0.0031632320737577492,
+    "metric_kind": "distance"
+  },
+  {
+    "time": "2026-05-08 02:41:35",
+    "query_name": "s1_22.jpg",
+    "top1_name": "s32",
+    "top1_metric_value": 4.580170350886245,
+    "top2_name": "s1",
+    "top2_metric_value": 4.540821218756734,
+    "metric_kind": "score"
+  },
+  {
+    "time": "2026-05-10 02:05:01",
+    "query_name": "s1_8.pgm",
+    "top1_name": "s1",
+    "top1_metric_value": 10.52954346060545,
+    "top2_name": "s1",
+    "top2_metric_value": 11.401320256960963,
+    "metric_kind": "distance"
+  }
+]
