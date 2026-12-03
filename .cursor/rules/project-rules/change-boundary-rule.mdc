@@ -1,0 +1,18 @@
+---
+description: 可修改范围与禁止修改范围执行规则
+alwaysApply: true
+---
+
+# Change Boundary Rule
+
+## 执行顺序（最小版）
+- 动手前先读 `project-info/change-boundary.md`。
+- 边界不清时，先澄清边界再改动。
+
+## 边界约束（最小版）
+- `data/`、`Lin_try/` 禁止直接修改。
+- 其他路径按 `project-info/change-boundary.md` 的“可改/部分可改/禁改”执行。
+
+## 合规输出（最小版）
+- 说明改动是否遵守边界。
+- 若参考 `Lin_try/`，需写明来源、原因、用途。

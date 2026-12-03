@@ -1,0 +1,12 @@
+---
+description: React 前端开发模式与约束
+globs: **/*.{js,jsx,ts,tsx}
+alwaysApply: false
+---
+
+# React Patterns
+
+## 最小约束
+- 使用函数式组件与 PascalCase 命名。
+- 复杂逻辑优先提取为 Hook；避免单组件过大。
+- 网络请求统一封装；副作用集中在 `useEffect` 并补齐依赖。

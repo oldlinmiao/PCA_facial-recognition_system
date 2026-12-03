@@ -1,0 +1,36 @@
+---
+description: 项目通用规则与硬约束
+alwaysApply: true
+---
+
+# Project Basics
+
+## 核心约束（最小版）
+- 规则冲突时：优先本仓库 `.cursor/rules/**` 与 `project-info/change-boundary.md`。
+- 仅在 `PCA_facial recognition_system/` 内改动。
+- 项目存档以 **Git 提交历史**为主；不再使用早期本地快照/plans 作为正式存档。
+- 需求设计与项目架构应具备可扩展性：新增需求优先在当前架构上扩展，避免破坏已完成需求与既有流程。
+- 文档中的数学公式请使用 **Markdown 的 LaTeX 数学公式语法**：行内公式用 `$...$`，独立公式块用 `$$...$$`。
+
+## 目录职责（最小版）
+- `system/`：项目程序实现。
+- `project-info/`：正式文档（产品需求、技术架构、模块/接口/验收等）。
+- `project_workspace/`：当你**不需要**把产出整理进 `project-info` 时，可指定将草稿、会话资料等生成在此；`project_workspace/log.md` 仅追加。
+
+## 执行硬规则（最小版）
+- 修改前先读 `project-info/change-boundary.md`。
+- 改动完成后必须追加 `project_workspace/log.md`（时间格式 `YYYY-MM-DD HH:mm:ss`）。
+- 任意改动须同步更新相关实现与文档（`system/` 与对应 `project-info/`，以及受影响的 `ARCHITECTURE.md`、`INDEX.md`），避免仓库内前后矛盾。
+- 不做破坏性操作；`data/` 与 `Lin_try/` 禁止直接修改。
+
+## 模块文档模板（按 KPCA 风格）
+- `project-info` 下拆分模块文档应统一包含以下章节：
+  1) 职责  
+  2) 代码入口  
+  3) 关键变量说明（含类型/形状）  
+  4) 完整实现流程（Step 1..n）  
+  5) 关键公式（若无则明确写“无核心数学公式”）  
+  6) 依赖关系  
+  7) 修改指引  
+  8) 实现记录要求  
+- 公式书写统一使用 Markdown LaTeX：行内 `$...$`，独立公式块 `$$...$$`。
