@@ -1,1 +1,1 @@
-详细文档请看[INDEX.md](./INDEX.md)
+**文档索引**请看[INDEX.md](./INDEX.md)
